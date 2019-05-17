@@ -23,3 +23,5 @@ La función encrip2(): comienza un proceso para encriptar empleando diversos alg
 Las funciones bruto1() y bruto2(): devuelven intentos de texto desencriptado hasta que el usuario encuentra su texto a partir de letras minúsculas y letras mayúsculas respectivamente.
 
 
+
+![](https://i.imgur.com/xawydMG.png)
