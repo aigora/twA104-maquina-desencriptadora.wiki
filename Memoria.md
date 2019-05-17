@@ -25,3 +25,15 @@ Las funciones bruto1() y bruto2(): devuelven intentos de texto desencriptado has
 
 
 ![](https://i.imgur.com/xawydMG.png)
+
+![](https://i.imgur.com/SLKSWD2.png)
+
+![](https://i.imgur.com/OHU25SY.png)
+
+![](https://i.imgur.com/QdRjWOJ.png)
+
+![](https://i.imgur.com/Sb3UKQD.png)
+
+![](https://i.imgur.com/DnJRJwc.png)
+
+![](https://i.imgur.com/As5Z8n8.png)
